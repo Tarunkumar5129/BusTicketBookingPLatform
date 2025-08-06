@@ -1,0 +1,87 @@
+.login-container {
+  min-height: 100vh;
+  background-image: url('/public/bus-bg.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.app-title {
+  font-size: 32px;
+  color: #004080;
+  margin-bottom: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  width: 320px;
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  text-align: center;
+}
+
+
+.login-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-input {
+  margin: 0.6rem 0;
+  padding: 0.6rem;
+  width: 92%;
+  border-radius: 5px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+}
+
+.login-button {
+  margin-top: 1rem;
+  padding: 0.6rem;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-button:hover {
+  background-color: #0056b3;
+}
+
+
+.error-message {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
+.signup{
+
+  margin-left: 40%;
+}
+.signup h2{
+
+  font-size: large;
+ cursor: pointer;
+  color: aliceblue;
+}

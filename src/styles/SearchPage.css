@@ -1,0 +1,135 @@
+.search-container {
+  padding: 2.5rem;
+  background-color: #f9f9f9;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 800px;
+}
+
+.search-container h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+  color: #222;
+}
+
+.search-fields {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.search-fields label {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.search-fields select {
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  border: 1.5px solid #bbb;
+  font-size: 1rem;
+}
+
+.search-fields button {
+  padding: 0.7rem 1.5rem;
+  background-color: #007bff;
+  color: white;
+  font-size: 1.05rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-fields button:hover {
+  background-color: #0056b3;
+}
+
+.bus-card {
+  border: 1.5px solid #ddd;
+  padding: 1.3rem;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  font-size: 1.1rem;
+}
+
+.bus-card p {
+  margin: 0.4rem 0;
+}
+
+.bus-card button {
+  margin-top: 0.7rem;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.bus-card button:hover {
+  background-color: #1e7e34;
+}
+
+.warning-text {
+  color: red;
+  margin-top: 1.2rem;
+  font-size: 1rem;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 2rem;
+  color: #777;
+  font-size: 1.1rem;
+}
+
+.empty-state img {
+  width: 180px;
+  height: auto;
+  margin-bottom: 1rem;
+}
+.booking-form-wrapper {
+ 
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+.selected-card{
+    border: 1.5px solid #ddd;
+  padding: 1.3rem;
+  border-radius: 10px;
+  margin-top: 1.5rem;
+ background:  #f7f3c8;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  font-size: 1.1rem;
+}
+.search-fields select,
+.search-fields input[type="date"] {
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  border: 1.5px solid #bbb;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.search-fields select:focus,
+.search-fields input[type="date"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+  outline: none;
+}
+
+.search-fields label {
+  color: #333;
+}
